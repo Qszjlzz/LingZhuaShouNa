@@ -1,4 +1,32 @@
-# 灵爪收纳 SmartPaw
+# 灵爪收纳 · SmartPawNest
+
+**[下载最新版 iOS 工程（17 MB）](https://github.com/Qszjlzz/LingZhuaShouNa/raw/refs/heads/codex/smartpaw-nest-ios/SmartPawNest-iOS.zip)**　·　[查看整理流程大图](Guide.png)
+
+拍一张桌面照，点选要整理的物品，跟着图解一次整理一件。整理完可以补拍完成照，拖动对比前后的变化，也可以把整件家具存进房间。
+
+![从照片圈选、图文步骤、摆放示意到完成照对比，使用同机位合成演示图](Guide.png)
+
+### 运行新版
+
+1. 下载上面的 **SmartPawNest-iOS.zip**，解压后打开 `SmartPawNest/SmartPawNest.xcodeproj`。仓库根目录的 `SmartPaw.xcodeproj` 保留给比赛版。
+2. 在 Mac 上用 Xcode 27.2 选择 **SmartPawNest** 和一台 iPhone 模拟器，按 **⌘R**。最低部署版本为 iOS 18。真机安装需要 Apple 签名和 App Group 配置。
+3. 将包内 `UITests/SortingFixture.jpg` 和 `UITests/OrganizingShelfFixture.jpg` 拖到模拟器中。在「拍照」选择「整理空间」，从相册选第一张。核对圈选，按步骤整理，最后选择第二张作为完成照。
+
+本地流程包含端侧模型，可离线体验。识别有误时可以改名、补圈或指定位置。示意图只画有位置依据的物品，完成照由用户添加。示例图片为合成桌面。在线服务需另行配置，账号与同步为本地演示。完整说明和测试方法见压缩包中的 README。
+
+<details>
+<summary>核对下载文件</summary>
+
+SHA-256 · `49cb8c09455cbbc8fad6bb8c2269b64071d51d86cffed6ed2a79cd0f5ec0b0a7`
+
+</details>
+
+---
+
+## 原比赛版 · SmartPaw
+
+以下说明适用于原比赛版。
+
 
 对着乱掉的书桌拍一张照片，App 在本地识别出有哪些东西，然后给出一份能照着做的收纳方案，并跟踪你做到了第几步。
 
