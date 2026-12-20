@@ -1,0 +1,1237 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0290DB9E2915B6B3CE68C220 /* HabitatRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2FF9E5B8D13065168F16C58 /* HabitatRecord.swift */; };
+		0A92C13F1ACDDF93211C5EFA /* CollectionInbox.swift in Sources */ = {isa = PBXBuildFile; fileRef = 421FA3ED22C602190A8D33D6 /* CollectionInbox.swift */; };
+		0AF83942B3CF85DAEB657A03 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 98BBF74C855061E35A1D225D /* Foundation.framework */; };
+		0AFB5C26F71DB6218C0848FF /* SharedInspiration.swift in Sources */ = {isa = PBXBuildFile; fileRef = D3F51598B3049FC38EFC5E2F /* SharedInspiration.swift */; };
+		0C063A7713FB54B3D0D8479C /* NestRootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 123521B83C68B02C2B3B3C13 /* NestRootView.swift */; };
+		0D3BF267D347323871C0B62C /* ShareViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A8FCC4E21B69E906348A979 /* ShareViewController.swift */; };
+		0EB8D6788BF47874283193C5 /* EnvironmentSetupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74498FB63D4857F1B864B8A7 /* EnvironmentSetupView.swift */; };
+		15C8188767197A634DAAFFA6 /* SpaceModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 88FB9443D8A1C55F93FA8A4A /* SpaceModels.swift */; };
+		2592248B703F4E0D2098523B /* HabitatHouseView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E64DD53EED15C55ADDCBDA4E /* HabitatHouseView.swift */; };
+		27269115BD563C14605A7249 /* ReferenceChoices.swift in Sources */ = {isa = PBXBuildFile; fileRef = 96C4DAE080201778648965D0 /* ReferenceChoices.swift */; };
+		2D85E58CCB69CD283DB912AE /* PhotoTools.swift in Sources */ = {isa = PBXBuildFile; fileRef = E673471E4A34897896B99BF3 /* PhotoTools.swift */; };
+		2E61B25556BBEE61C1CEE1E4 /* CaptureLibraryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04E267590CEBED758DB470E8 /* CaptureLibraryView.swift */; };
+		2E6FB48DD54EB8F97AA28137 /* SetupPlan.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC6E3D13848355A927A6ED84 /* SetupPlan.swift */; };
+		2FC3DC6D32BE02258311A16B /* SpacesHomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED7FC44D2BE6A3B7C597F3BC /* SpacesHomeView.swift */; };
+		32C17C4AD3BD9ADA07EA7252 /* InspirationPreview.swift in Sources */ = {isa = PBXBuildFile; fileRef = 17C208A55B166319E4E19C95 /* InspirationPreview.swift */; };
+		35167E27DA41178DACB912CE /* OrganizingActivityAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16CEA0D273A2535C4176B687 /* OrganizingActivityAttributes.swift */; };
+		37E07A3974F9F67FCC667B6A /* SetupPlanTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E7A1D182364F872E9E9E1DD /* SetupPlanTests.swift */; };
+		3CD243A511C65E6206FB11CF /* SortingPlan.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3697D5809035BA8A19E69D77 /* SortingPlan.swift */; };
+		3E3CAD020E533899A7001C6A /* StorageRecovery.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B05ECC3AFBEE592A8A1CE1 /* StorageRecovery.swift */; };
+		409DB8A15736BFEE1D62F2CB /* SortingUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0926D3B0D17F7138AEEF3D /* SortingUITests.swift */; };
+		710EAAAEC6BFF4BB2D8E40B1 /* PhotoGuideUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD8A28BDA846C245918E0DB0 /* PhotoGuideUITests.swift */; };
+		44A03C94BDA2E94BC62B8A61 /* LibraryRecords.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3DC9AA1CF0731DFDDC3FB98B /* LibraryRecords.swift */; };
+		455B07064657C66E64E8D499 /* SpaceTemplate.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE821CE7789076A8C77BCF29 /* SpaceTemplate.swift */; };
+		45822CB52AE51650EB591165 /* GuidedCamera.swift in Sources */ = {isa = PBXBuildFile; fileRef = EF24E639F51638A06345BE88 /* GuidedCamera.swift */; };
+		4AFB21B0192BE276EE928A94 /* OrganizingCheckpoints.swift in Sources */ = {isa = PBXBuildFile; fileRef = D6DF0DB1749A9B2493B5B0A7 /* OrganizingCheckpoints.swift */; };
+		4C2A58BBD94C574BA0D66906 /* IsometricCanvas.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C9A34609DC17E95D9AB9DC2 /* IsometricCanvas.swift */; };
+		4EC6F87B4E99B09C51F14C15 /* CollectionsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C9EEE1F499551130BEF7B6AF /* CollectionsView.swift */; };
+		5B1D39CF189921F2E0DBA001 /* WardrobeFrontView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B1D39CF189921F2E0DBA002 /* WardrobeFrontView.swift */; };
+		5B1D39CF189921F2E0DBA003 /* BedroomWardrobeModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B1D39CF189921F2E0DBA004 /* BedroomWardrobeModel.swift */; };
+		5B1D39CF189921F2E0DBA005 /* InteractiveDeskModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B1D39CF189921F2E0DBA006 /* InteractiveDeskModel.swift */; };
+		5B1D39CF189921F2E0DBA090 /* RoomPreviewUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B1D39CF189921F2E0DBA091 /* RoomPreviewUITests.swift */; };
+		5B1D39CF189921F2E0DBB001 /* RoomPreviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B1D39CF189921F2E0DBB002 /* RoomPreviewView.swift */; };
+		5B1D39CF189921F2E0DBB003 /* RoomPreview in Resources */ = {isa = PBXBuildFile; fileRef = 5B1D39CF189921F2E0DBB004 /* RoomPreview */; };
+		61556BCD93BFE9E5FD9B76FE /* UnifiedLibraryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 037360F6AEEC0EB9A18AFB0E /* UnifiedLibraryTests.swift */; };
+		61C7FF46C439248F4556507A /* DailyReset.swift in Sources */ = {isa = PBXBuildFile; fileRef = 185E3C6FC5102AB76A2AAFE8 /* DailyReset.swift */; };
+		66E8C28B6F5472D63594247A /* InventoryPlacement.swift in Sources */ = {isa = PBXBuildFile; fileRef = F595079F5B44AEA4C0AF5005 /* InventoryPlacement.swift */; };
+		74B6091065350BAF9B44DFD0 /* OrganizingActivityWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6239E9BA5AEFDF32F7796BD1 /* OrganizingActivityWidget.swift */; };
+		7A2A2C1C7B14C47DB0D677F4 /* NestStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5DB166CEB37A04B354AFFFB5 /* NestStyle.swift */; };
+		7CD45D512108BB46A7ED3C62 /* QuickHomeRecipe.swift in Sources */ = {isa = PBXBuildFile; fileRef = 60AB633D0667A92E8C4B7166 /* QuickHomeRecipe.swift */; };
+		7E40DB2F6C97184D2D5D52FF /* SceneConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F16F443464F684AD7589A73 /* SceneConfiguration.swift */; };
+		7E72F12F72007D0C302CDC0E /* CollectionImportTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BED2A973ABE339C9C85ABEA5 /* CollectionImportTests.swift */; };
+		80B4CE82A9DF40DC546CF726 /* ProfileCenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41E9F533E5B1C9BCB6B782EA /* ProfileCenter.swift */; };
+		85005218FC44DF38B6D39DEC /* SortingFixture.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 6C904461EF3F1A74C2CBDB7E /* SortingFixture.jpg */; };
+		8558A6820D6DF7BE2C7EFA34 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 98BBF74C855061E35A1D225D /* Foundation.framework */; };
+		85E422D30677A32AF4B93725 /* RoomLens.swift in Sources */ = {isa = PBXBuildFile; fileRef = 66334F76A450234637769691 /* RoomLens.swift */; };
+		A1470C327FCBFD1C402C0785 /* OrganizingIllustrations.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1470C327FCBFD1C402C0784 /* OrganizingIllustrations.swift */; };
+		6B0873D1F0D7E9FBF0C7554E /* PhotoGuideViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = D2DBA6DAECD20687C9200883 /* PhotoGuideViews.swift */; };
+		1A3F252BE3072E6B897CE7F9 /* PhotoMarkEditor.swift in Sources */ = {isa = PBXBuildFile; fileRef = E3632155BC23B4DA6D8002E3 /* PhotoMarkEditor.swift */; };
+		B248F30BA7C3F180D3F02A82 /* PhotoGuideCanvas.swift in Sources */ = {isa = PBXBuildFile; fileRef = 43D90869A2B87FFA734F48BD /* PhotoGuideCanvas.swift */; };
+		BB2177896A788FFD117B839B /* PhotoGuidance.swift in Sources */ = {isa = PBXBuildFile; fileRef = 48139D3B258064E1A93D978B /* PhotoGuidance.swift */; };
+		E1CE1A3DB56DBD96C20407D1 /* NestObjects.mlpackage in Sources */ = {isa = PBXBuildFile; fileRef = E2342C291211727F386B0CD8 /* NestObjects.mlpackage */; };
+		3862841E3FE3FCAE82EF231D /* PhotoObjectDetector.swift in Sources */ = {isa = PBXBuildFile; fileRef = 48B3F2D1B1D73596A362D900 /* PhotoObjectDetector.swift */; };
+		87A2584172425F6648BDA997 /* CollectionFlowUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 56E235C2479B41D416B42A2C /* CollectionFlowUITests.swift */; };
+		87E4819D45649DADA7CA9640 /* OrganizingRoomScanView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF26FF558AE5303886C0F39C /* OrganizingRoomScanView.swift */; };
+		8A64FD872AC6E345838B1979 /* UnifiedFrontendUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C432E0E1CE9A9DA1E5E47A27 /* UnifiedFrontendUITests.swift */; };
+		8B1F4AD01BF697CF105EBD98 /* DeskPreferences.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7AD98BA8A2B4640025FD243 /* DeskPreferences.swift */; };
+		8CC0FD68DDD5D565E1A65307 /* ProductStructureUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 899BA958D2262CD4B1837B8B /* ProductStructureUITests.swift */; };
+		8EAAE02DDBBCDB3DBB8AFF7B /* AccountExperience.swift in Sources */ = {isa = PBXBuildFile; fileRef = D82C11050205F986C6510507 /* AccountExperience.swift */; };
+		922411369CBC4D75DC65D877 /* LocationRemoval.swift in Sources */ = {isa = PBXBuildFile; fileRef = B6983049A4FB56E6E533A57C /* LocationRemoval.swift */; };
+		943178B0EBA4031C668AED83 /* PublicNote.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D4B81BDB54B1647CC6D16EC /* PublicNote.swift */; };
+		954FF8A60276A6F5412A17DC /* OrganizingWidget.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = AD731AAB60E1F2BC4D90EB43 /* OrganizingWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		95AA8960117B2FD07F7F6DC3 /* PlacementBoard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8982577EEC778166CEBD4E64 /* PlacementBoard.swift */; };
+		961DE01FD553447A9BF434BB /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 0C6949CCDA647A3BE7C799E2 /* Assets.xcassets */; };
+		9964815FA8F97855A35D9AEA /* SmartPawNestApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F580787B049C6EB4E6D1322 /* SmartPawNestApp.swift */; };
+		9BB885AD19A623E230E86969 /* ItemsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8DD842B2C826AC227724B119 /* ItemsView.swift */; };
+		9E66DAACDE907B4098B4B52A /* LocationChanges.swift in Sources */ = {isa = PBXBuildFile; fileRef = 94A294F2134436F57FE15B68 /* LocationChanges.swift */; };
+		A0549F3DBE9DC9B010CBF265 /* FurnitureTools.swift in Sources */ = {isa = PBXBuildFile; fileRef = C75FFE6526C09E585D499DEC /* FurnitureTools.swift */; };
+		A5DF73064C16DD930829D76D /* SpaceDirectory.swift in Sources */ = {isa = PBXBuildFile; fileRef = E381A524DFB92182AB713127 /* SpaceDirectory.swift */; };
+		A93A605FD067558734FF462A /* CollectionInbox.swift in Sources */ = {isa = PBXBuildFile; fileRef = 421FA3ED22C602190A8D33D6 /* CollectionInbox.swift */; };
+		AA732CAF3E5DEFCB659C3A44 /* FurniturePlacementTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B454BB8EB0EA13E891B6358 /* FurniturePlacementTests.swift */; };
+		AC6329C32FD66F08804F6E3A /* SortingTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A447847A0E7E31FF425236C4 /* SortingTests.swift */; };
+		1D726765529D4997D67A7DFE /* PhotoGuideTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2E9A1F1173C3BFE75D48E1E /* PhotoGuideTests.swift */; };
+		B15B578BD9714D8CD6E35B6D /* CollectionsFeature.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE4397A31217FD7236A8A51D /* CollectionsFeature.swift */; };
+		B72D6A9823F441801E0AC001 /* OrganizingSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = B72D6A9823F441801E0AC011 /* OrganizingSession.swift */; };
+		B72D6A9823F441801E0AC002 /* OrganizingJourneyView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B72D6A9823F441801E0AC012 /* OrganizingJourneyView.swift */; };
+		B72D6A9823F441801E0AC003 /* OrganizingEntryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B72D6A9823F441801E0AC013 /* OrganizingEntryView.swift */; };
+		B72D6A9823F441801E0AC020 /* OrganizingDeskFixture.jpg in Resources */ = {isa = PBXBuildFile; fileRef = B72D6A9823F441801E0AC022 /* OrganizingDeskFixture.jpg */; };
+		8F8BD423D8CB4B6091877231 /* OrganizingDeskFixture.jpg in Resources */ = {isa = PBXBuildFile; fileRef = B72D6A9823F441801E0AC022 /* OrganizingDeskFixture.jpg */; };
+		B72D6A9823F441801E0AC021 /* OrganizingShelfFixture.jpg in Resources */ = {isa = PBXBuildFile; fileRef = B72D6A9823F441801E0AC023 /* OrganizingShelfFixture.jpg */; };
+		B72D6A9823F441801E0AC060 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = B72D6A9823F441801E0AC061 /* PrivacyInfo.xcprivacy */; };
+		5DE138BBFE49EAD3E398272E /* YOLOX-NOTICE.txt in Resources */ = {isa = PBXBuildFile; fileRef = 0B460C12209E9040A7CD3BB5 /* YOLOX-NOTICE.txt */; };
+		BA7B8A9DEEE8E2BA7CE29E08 /* CaptureRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = 866E93F6E9F633020CCCDC66 /* CaptureRecord.swift */; };
+		BC6D052001EEB91548EDCF4D /* CollectionShare.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = 8271A04D908D91D75AC3B411 /* CollectionShare.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		BD6680AAD899151090DA3E1B /* HabitatDomainTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D0971DCC0FA4AE4842DF134 /* HabitatDomainTests.swift */; };
+		C4587D943DC392AA0A88FEEA /* SortingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2575F5C4CF0DAE24CE2BC026 /* SortingView.swift */; };
+		C85AFB0BCDE6CF968B833775 /* FurniturePlacement.swift in Sources */ = {isa = PBXBuildFile; fileRef = F50301374472784DC5028F6E /* FurniturePlacement.swift */; };
+		CE011154BC5DA074AA912A08 /* OrganizingLiveActivity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 69B97B33FBC48EB3B7996505 /* OrganizingLiveActivity.swift */; };
+		CE3553B1C7E8B7D8F8A80A5E /* OrganizingActivityAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16CEA0D273A2535C4176B687 /* OrganizingActivityAttributes.swift */; };
+		D06A39E8B520042F92F1ABBC /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E5430310F2C5C635688505F9 /* Foundation.framework */; };
+		D655227EA5C7A6EA3CEC475D /* SceneMapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF285642FAE2156A092A9472 /* SceneMapView.swift */; };
+		D753ADD255B3E6E84C3A866D /* SmartPawNestUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20E74A6888FB8EFD4F184E69 /* SmartPawNestUITests.swift */; };
+		D8423F93C77FEDCBC7795974 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E5430310F2C5C635688505F9 /* Foundation.framework */; };
+		DA1EA39920741E3F01677CDD /* GrowthCenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 914826E5DE20F005FE4CB118 /* GrowthCenter.swift */; };
+		DB8D5AA766B5EA6C48C4AE03 /* NativeRoomFlowUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B723BF5CDE50A6AF1521104B /* NativeRoomFlowUITests.swift */; };
+		DEC551A0C9726C6A2636B388 /* SceneSelectionUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = DCCC4A5BEA913AC40B91C63E /* SceneSelectionUITests.swift */; };
+		E1AAFA6AABDB3E7BA108B102 /* FurnitureMatchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E1AAFA6AABDB3E7BA108B112 /* FurnitureMatchView.swift */; };
+		E367751BB8A207BA69381B27 /* SpaceEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C8827E9065AF72F2EED4A970 /* SpaceEditorView.swift */; };
+		E58CECF648FC1837D9C5A419 /* MiniatureRoomView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C142A5E616A1DB1257AEB38C /* MiniatureRoomView.swift */; };
+		E633B4B53221EB9318913349 /* HabitatLayout.swift in Sources */ = {isa = PBXBuildFile; fileRef = C1D2850119BD25CA1A4DBFED /* HabitatLayout.swift */; };
+		EC9A97DEF153343C2CD099C9 /* InventoryTools.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B0E1479CDB59BB4E9AA196A /* InventoryTools.swift */; };
+		F34E0650A775DFC7DC37CC8D /* GuidedSteps.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8047B556A9FAB870EEF0A8B7 /* GuidedSteps.swift */; };
+		F4E9B86CDCAC861B867EA0FF /* LibraryRecordsTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE7096F9A75A0CAC9387B497 /* LibraryRecordsTests.swift */; };
+		F96C11CB9B58ED1455E2F223 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E5430310F2C5C635688505F9 /* Foundation.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		136AE64CCA14A44B182AD0EA /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = C8C5D328B38D0235063025BA /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 99EFF110E95C8B0909F28205;
+			remoteInfo = SmartPawNest;
+		};
+		9B149ACA2B72EE0A1595A033 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = C8C5D328B38D0235063025BA /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 476C427A4DFF5A13AC114CB4;
+			remoteInfo = CollectionShare;
+		};
+		EA34C4B2564FFD1BBB913F3F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = C8C5D328B38D0235063025BA /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 885C0E05BD091A15F02DB7AC;
+			remoteInfo = OrganizingWidget;
+		};
+		F6C9F6EEAAA0DA3259128A30 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = C8C5D328B38D0235063025BA /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 99EFF110E95C8B0909F28205;
+			remoteInfo = SmartPawNest;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		53E3717138BAA0FA77509628 /* Embed App Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				BC6D052001EEB91548EDCF4D /* CollectionShare.appex in Embed App Extensions */,
+				954FF8A60276A6F5412A17DC /* OrganizingWidget.appex in Embed App Extensions */,
+			);
+			name = "Embed App Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		037360F6AEEC0EB9A18AFB0E /* UnifiedLibraryTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = UnifiedLibraryTests.swift; sourceTree = "<group>"; };
+		04E267590CEBED758DB470E8 /* CaptureLibraryView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CaptureLibraryView.swift; sourceTree = "<group>"; };
+		0C6949CCDA647A3BE7C799E2 /* Assets.xcassets */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		0EF74D7834E45F3613675D9A /* SmartPawNestTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SmartPawNestTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		12001E419616C08B57D72832 /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		123521B83C68B02C2B3B3C13 /* NestRootView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = NestRootView.swift; sourceTree = "<group>"; };
+		16CEA0D273A2535C4176B687 /* OrganizingActivityAttributes.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = OrganizingActivityAttributes.swift; sourceTree = "<group>"; };
+		17C208A55B166319E4E19C95 /* InspirationPreview.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = InspirationPreview.swift; sourceTree = "<group>"; };
+		185E3C6FC5102AB76A2AAFE8 /* DailyReset.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = DailyReset.swift; sourceTree = "<group>"; };
+		1A0926D3B0D17F7138AEEF3D /* SortingUITests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SortingUITests.swift; sourceTree = "<group>"; };
+		AD8A28BDA846C245918E0DB0 /* PhotoGuideUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "PhotoGuideUITests.swift"; sourceTree = "<group>"; };
+		1F16F443464F684AD7589A73 /* SceneConfiguration.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SceneConfiguration.swift; sourceTree = "<group>"; };
+		20E74A6888FB8EFD4F184E69 /* SmartPawNestUITests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SmartPawNestUITests.swift; sourceTree = "<group>"; };
+		2575F5C4CF0DAE24CE2BC026 /* SortingView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SortingView.swift; sourceTree = "<group>"; };
+		2C9A34609DC17E95D9AB9DC2 /* IsometricCanvas.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = IsometricCanvas.swift; sourceTree = "<group>"; };
+		2D4B81BDB54B1647CC6D16EC /* PublicNote.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PublicNote.swift; sourceTree = "<group>"; };
+		3697D5809035BA8A19E69D77 /* SortingPlan.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SortingPlan.swift; sourceTree = "<group>"; };
+		3A8FCC4E21B69E906348A979 /* ShareViewController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ShareViewController.swift; sourceTree = "<group>"; };
+		3DC9AA1CF0731DFDDC3FB98B /* LibraryRecords.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = LibraryRecords.swift; sourceTree = "<group>"; };
+		41E9F533E5B1C9BCB6B782EA /* ProfileCenter.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ProfileCenter.swift; sourceTree = "<group>"; };
+		421FA3ED22C602190A8D33D6 /* CollectionInbox.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CollectionInbox.swift; sourceTree = "<group>"; };
+		4E7A1D182364F872E9E9E1DD /* SetupPlanTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SetupPlanTests.swift; sourceTree = "<group>"; };
+		56E235C2479B41D416B42A2C /* CollectionFlowUITests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CollectionFlowUITests.swift; sourceTree = "<group>"; };
+		5B1D39CF189921F2E0DBA002 /* WardrobeFrontView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = WardrobeFrontView.swift; sourceTree = "<group>"; };
+		5B1D39CF189921F2E0DBA004 /* BedroomWardrobeModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BedroomWardrobeModel.swift; sourceTree = "<group>"; };
+		5B1D39CF189921F2E0DBA006 /* InteractiveDeskModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = InteractiveDeskModel.swift; sourceTree = "<group>"; };
+		5B1D39CF189921F2E0DBA091 /* RoomPreviewUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RoomPreviewUITests.swift; sourceTree = "<group>"; };
+		5B1D39CF189921F2E0DBB002 /* RoomPreviewView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = RoomPreviewView.swift; sourceTree = "<group>"; };
+		5B1D39CF189921F2E0DBB004 /* RoomPreview */ = {isa = PBXFileReference; lastKnownFileType = folder; path = RoomPreview; sourceTree = "<group>"; };
+		5DB166CEB37A04B354AFFFB5 /* NestStyle.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = NestStyle.swift; sourceTree = "<group>"; };
+		60AB633D0667A92E8C4B7166 /* QuickHomeRecipe.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = QuickHomeRecipe.swift; sourceTree = "<group>"; };
+		6239E9BA5AEFDF32F7796BD1 /* OrganizingActivityWidget.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = OrganizingActivityWidget.swift; sourceTree = "<group>"; };
+		66334F76A450234637769691 /* RoomLens.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = RoomLens.swift; sourceTree = "<group>"; };
+		A1470C327FCBFD1C402C0784 /* OrganizingIllustrations.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OrganizingIllustrations.swift; sourceTree = "<group>"; };
+		D2DBA6DAECD20687C9200883 /* PhotoGuideViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "PhotoGuideViews.swift"; sourceTree = "<group>"; };
+		E3632155BC23B4DA6D8002E3 /* PhotoMarkEditor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "PhotoMarkEditor.swift"; sourceTree = "<group>"; };
+		43D90869A2B87FFA734F48BD /* PhotoGuideCanvas.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "PhotoGuideCanvas.swift"; sourceTree = "<group>"; };
+		48139D3B258064E1A93D978B /* PhotoGuidance.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "PhotoGuidance.swift"; sourceTree = "<group>"; };
+		E2342C291211727F386B0CD8 /* NestObjects.mlpackage */ = {isa = PBXFileReference; lastKnownFileType = folder.mlpackage; path = "NestObjects.mlpackage"; sourceTree = "<group>"; };
+		48B3F2D1B1D73596A362D900 /* PhotoObjectDetector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "PhotoObjectDetector.swift"; sourceTree = "<group>"; };
+		69B97B33FBC48EB3B7996505 /* OrganizingLiveActivity.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = OrganizingLiveActivity.swift; sourceTree = "<group>"; };
+		6C904461EF3F1A74C2CBDB7E /* SortingFixture.jpg */ = {isa = PBXFileReference; includeInIndex = 1; path = SortingFixture.jpg; sourceTree = "<group>"; };
+		74498FB63D4857F1B864B8A7 /* EnvironmentSetupView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = EnvironmentSetupView.swift; sourceTree = "<group>"; };
+		8047B556A9FAB870EEF0A8B7 /* GuidedSteps.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = GuidedSteps.swift; sourceTree = "<group>"; };
+		8271A04D908D91D75AC3B411 /* CollectionShare.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = CollectionShare.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		866E93F6E9F633020CCCDC66 /* CaptureRecord.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CaptureRecord.swift; sourceTree = "<group>"; };
+		88FB9443D8A1C55F93FA8A4A /* SpaceModels.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SpaceModels.swift; sourceTree = "<group>"; };
+		8982577EEC778166CEBD4E64 /* PlacementBoard.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PlacementBoard.swift; sourceTree = "<group>"; };
+		899BA958D2262CD4B1837B8B /* ProductStructureUITests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ProductStructureUITests.swift; sourceTree = "<group>"; };
+		8B0E1479CDB59BB4E9AA196A /* InventoryTools.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = InventoryTools.swift; sourceTree = "<group>"; };
+		8B454BB8EB0EA13E891B6358 /* FurniturePlacementTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = FurniturePlacementTests.swift; sourceTree = "<group>"; };
+		8D0971DCC0FA4AE4842DF134 /* HabitatDomainTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = HabitatDomainTests.swift; sourceTree = "<group>"; };
+		8DD842B2C826AC227724B119 /* ItemsView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ItemsView.swift; sourceTree = "<group>"; };
+		8F580787B049C6EB4E6D1322 /* SmartPawNestApp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SmartPawNestApp.swift; sourceTree = "<group>"; };
+		9107FBBF68B42910A1F6DC05 /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		914826E5DE20F005FE4CB118 /* GrowthCenter.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = GrowthCenter.swift; sourceTree = "<group>"; };
+		94A294F2134436F57FE15B68 /* LocationChanges.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = LocationChanges.swift; sourceTree = "<group>"; };
+		96C4DAE080201778648965D0 /* ReferenceChoices.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ReferenceChoices.swift; sourceTree = "<group>"; };
+		98BBF74C855061E35A1D225D /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		A1B05ECC3AFBEE592A8A1CE1 /* StorageRecovery.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = StorageRecovery.swift; sourceTree = "<group>"; };
+		A447847A0E7E31FF425236C4 /* SortingTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SortingTests.swift; sourceTree = "<group>"; };
+		F2E9A1F1173C3BFE75D48E1E /* PhotoGuideTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "PhotoGuideTests.swift"; sourceTree = "<group>"; };
+		AD731AAB60E1F2BC4D90EB43 /* OrganizingWidget.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = OrganizingWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		AE821CE7789076A8C77BCF29 /* SpaceTemplate.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SpaceTemplate.swift; sourceTree = "<group>"; };
+		B2FF9E5B8D13065168F16C58 /* HabitatRecord.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = HabitatRecord.swift; sourceTree = "<group>"; };
+		B6983049A4FB56E6E533A57C /* LocationRemoval.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = LocationRemoval.swift; sourceTree = "<group>"; };
+		B723BF5CDE50A6AF1521104B /* NativeRoomFlowUITests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = NativeRoomFlowUITests.swift; sourceTree = "<group>"; };
+		B72D6A9823F441801E0AC011 /* OrganizingSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OrganizingSession.swift; sourceTree = "<group>"; };
+		B72D6A9823F441801E0AC012 /* OrganizingJourneyView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OrganizingJourneyView.swift; sourceTree = "<group>"; };
+		B72D6A9823F441801E0AC013 /* OrganizingEntryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OrganizingEntryView.swift; sourceTree = "<group>"; };
+		B72D6A9823F441801E0AC022 /* OrganizingDeskFixture.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = OrganizingDeskFixture.jpg; sourceTree = "<group>"; };
+		B72D6A9823F441801E0AC023 /* OrganizingShelfFixture.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = OrganizingShelfFixture.jpg; sourceTree = "<group>"; };
+		B72D6A9823F441801E0AC061 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		0B460C12209E9040A7CD3BB5 /* YOLOX-NOTICE.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = "YOLOX-NOTICE.txt"; sourceTree = "<group>"; };
+		BE7096F9A75A0CAC9387B497 /* LibraryRecordsTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = LibraryRecordsTests.swift; sourceTree = "<group>"; };
+		BED2A973ABE339C9C85ABEA5 /* CollectionImportTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CollectionImportTests.swift; sourceTree = "<group>"; };
+		BF26FF558AE5303886C0F39C /* OrganizingRoomScanView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = OrganizingRoomScanView.swift; sourceTree = "<group>"; };
+		BF285642FAE2156A092A9472 /* SceneMapView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SceneMapView.swift; sourceTree = "<group>"; };
+		C142A5E616A1DB1257AEB38C /* MiniatureRoomView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MiniatureRoomView.swift; sourceTree = "<group>"; };
+		C1D2850119BD25CA1A4DBFED /* HabitatLayout.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = HabitatLayout.swift; sourceTree = "<group>"; };
+		C432E0E1CE9A9DA1E5E47A27 /* UnifiedFrontendUITests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = UnifiedFrontendUITests.swift; sourceTree = "<group>"; };
+		C75FFE6526C09E585D499DEC /* FurnitureTools.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = FurnitureTools.swift; sourceTree = "<group>"; };
+		C8827E9065AF72F2EED4A970 /* SpaceEditorView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SpaceEditorView.swift; sourceTree = "<group>"; };
+		C9EEE1F499551130BEF7B6AF /* CollectionsView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CollectionsView.swift; sourceTree = "<group>"; };
+		CC6E3D13848355A927A6ED84 /* SetupPlan.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SetupPlan.swift; sourceTree = "<group>"; };
+		D3F51598B3049FC38EFC5E2F /* SharedInspiration.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SharedInspiration.swift; sourceTree = "<group>"; };
+		D6DF0DB1749A9B2493B5B0A7 /* OrganizingCheckpoints.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = OrganizingCheckpoints.swift; sourceTree = "<group>"; };
+		D82C11050205F986C6510507 /* AccountExperience.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AccountExperience.swift; sourceTree = "<group>"; };
+		D99D8A56063896E44FF4FA9D /* SmartPawNest.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SmartPawNest.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		DCCC4A5BEA913AC40B91C63E /* SceneSelectionUITests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SceneSelectionUITests.swift; sourceTree = "<group>"; };
+		DE4397A31217FD7236A8A51D /* CollectionsFeature.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CollectionsFeature.swift; sourceTree = "<group>"; };
+		E1AAFA6AABDB3E7BA108B112 /* FurnitureMatchView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FurnitureMatchView.swift; sourceTree = "<group>"; };
+		E29296548D39CF02069ADCB1 /* SmartPawNestUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SmartPawNestUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		E381A524DFB92182AB713127 /* SpaceDirectory.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SpaceDirectory.swift; sourceTree = "<group>"; };
+		E5430310F2C5C635688505F9 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = System/Library/Frameworks/Foundation.framework; sourceTree = SDKROOT; };
+		E64DD53EED15C55ADDCBDA4E /* HabitatHouseView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = HabitatHouseView.swift; sourceTree = "<group>"; };
+		E673471E4A34897896B99BF3 /* PhotoTools.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PhotoTools.swift; sourceTree = "<group>"; };
+		ED7FC44D2BE6A3B7C597F3BC /* SpacesHomeView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SpacesHomeView.swift; sourceTree = "<group>"; };
+		EF24E639F51638A06345BE88 /* GuidedCamera.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = GuidedCamera.swift; sourceTree = "<group>"; };
+		F50301374472784DC5028F6E /* FurniturePlacement.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = FurniturePlacement.swift; sourceTree = "<group>"; };
+		F595079F5B44AEA4C0AF5005 /* InventoryPlacement.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = InventoryPlacement.swift; sourceTree = "<group>"; };
+		F7AD98BA8A2B4640025FD243 /* DeskPreferences.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = DeskPreferences.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		58763451591DA5228AF9B255 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F96C11CB9B58ED1455E2F223 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A76BA8496399D296410884C8 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0AF83942B3CF85DAEB657A03 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AB5765618B7FE2FE878D9700 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8558A6820D6DF7BE2C7EFA34 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D70F57EE02AACCC382B15D19 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D06A39E8B520042F92F1ABBC /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D892DA4AA103B043B4D391FA /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D8423F93C77FEDCBC7795974 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		01B786F6F57DD2AAC43E5210 /* OrganizingWidget */ = {
+			isa = PBXGroup;
+			children = (
+				6239E9BA5AEFDF32F7796BD1 /* OrganizingActivityWidget.swift */,
+				9107FBBF68B42910A1F6DC05 /* Info.plist */,
+			);
+			name = OrganizingWidget;
+			path = OrganizingWidget;
+			sourceTree = "<group>";
+		};
+		027F4AF09A129274C46A2CCF /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				74498FB63D4857F1B864B8A7 /* EnvironmentSetupView.swift */,
+				2C9A34609DC17E95D9AB9DC2 /* IsometricCanvas.swift */,
+				C8827E9065AF72F2EED4A970 /* SpaceEditorView.swift */,
+				ED7FC44D2BE6A3B7C597F3BC /* SpacesHomeView.swift */,
+				5B1D39CF189921F2E0DBB002 /* RoomPreviewView.swift */,
+				04E267590CEBED758DB470E8 /* CaptureLibraryView.swift */,
+				C9EEE1F499551130BEF7B6AF /* CollectionsView.swift */,
+				8DD842B2C826AC227724B119 /* ItemsView.swift */,
+				BF285642FAE2156A092A9472 /* SceneMapView.swift */,
+				C142A5E616A1DB1257AEB38C /* MiniatureRoomView.swift */,
+				5B1D39CF189921F2E0DBA002 /* WardrobeFrontView.swift */,
+				5B1D39CF189921F2E0DBA004 /* BedroomWardrobeModel.swift */,
+				5B1D39CF189921F2E0DBA006 /* InteractiveDeskModel.swift */,
+				E64DD53EED15C55ADDCBDA4E /* HabitatHouseView.swift */,
+				DE4397A31217FD7236A8A51D /* CollectionsFeature.swift */,
+				17C208A55B166319E4E19C95 /* InspirationPreview.swift */,
+				88FB9443D8A1C55F93FA8A4A /* SpaceModels.swift */,
+				E381A524DFB92182AB713127 /* SpaceDirectory.swift */,
+				8B0E1479CDB59BB4E9AA196A /* InventoryTools.swift */,
+				914826E5DE20F005FE4CB118 /* GrowthCenter.swift */,
+				41E9F533E5B1C9BCB6B782EA /* ProfileCenter.swift */,
+				D82C11050205F986C6510507 /* AccountExperience.swift */,
+				C75FFE6526C09E585D499DEC /* FurnitureTools.swift */,
+				B6983049A4FB56E6E533A57C /* LocationRemoval.swift */,
+				A1B05ECC3AFBEE592A8A1CE1 /* StorageRecovery.swift */,
+				D3F51598B3049FC38EFC5E2F /* SharedInspiration.swift */,
+			);
+			name = Views;
+			path = Views;
+			sourceTree = "<group>";
+		};
+		02976A5418A7447C8300E03A /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				421FA3ED22C602190A8D33D6 /* CollectionInbox.swift */,
+				16CEA0D273A2535C4176B687 /* OrganizingActivityAttributes.swift */,
+			);
+			name = Shared;
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		18E4DA77664180B4DD8E726B /* Domain */ = {
+			isa = PBXGroup;
+			children = (
+				C1D2850119BD25CA1A4DBFED /* HabitatLayout.swift */,
+				B2FF9E5B8D13065168F16C58 /* HabitatRecord.swift */,
+				AE821CE7789076A8C77BCF29 /* SpaceTemplate.swift */,
+				60AB633D0667A92E8C4B7166 /* QuickHomeRecipe.swift */,
+				866E93F6E9F633020CCCDC66 /* CaptureRecord.swift */,
+				3DC9AA1CF0731DFDDC3FB98B /* LibraryRecords.swift */,
+				1F16F443464F684AD7589A73 /* SceneConfiguration.swift */,
+				F50301374472784DC5028F6E /* FurniturePlacement.swift */,
+				CC6E3D13848355A927A6ED84 /* SetupPlan.swift */,
+				F595079F5B44AEA4C0AF5005 /* InventoryPlacement.swift */,
+				94A294F2134436F57FE15B68 /* LocationChanges.swift */,
+			);
+			name = Domain;
+			path = Domain;
+			sourceTree = "<group>";
+		};
+		2548C7E4E8C297495DE77F87 /* UITests */ = {
+			isa = PBXGroup;
+			children = (
+				20E74A6888FB8EFD4F184E69 /* SmartPawNestUITests.swift */,
+				899BA958D2262CD4B1837B8B /* ProductStructureUITests.swift */,
+				DCCC4A5BEA913AC40B91C63E /* SceneSelectionUITests.swift */,
+				B723BF5CDE50A6AF1521104B /* NativeRoomFlowUITests.swift */,
+				5B1D39CF189921F2E0DBA091 /* RoomPreviewUITests.swift */,
+				56E235C2479B41D416B42A2C /* CollectionFlowUITests.swift */,
+				1A0926D3B0D17F7138AEEF3D /* SortingUITests.swift */,
+				AD8A28BDA846C245918E0DB0 /* PhotoGuideUITests.swift */,
+				6C904461EF3F1A74C2CBDB7E /* SortingFixture.jpg */,
+				B72D6A9823F441801E0AC022 /* OrganizingDeskFixture.jpg */,
+				B72D6A9823F441801E0AC023 /* OrganizingShelfFixture.jpg */,
+				C432E0E1CE9A9DA1E5E47A27 /* UnifiedFrontendUITests.swift */,
+			);
+			name = UITests;
+			path = UITests;
+			sourceTree = "<group>";
+		};
+		42548C72726CF10106EEB6DF = {
+			isa = PBXGroup;
+			children = (
+				CCE1A257170CD577A1B5C598 /* Products */,
+				8569ECED7551B89E826B2B2C /* Frameworks */,
+				AED6C237CD632D4CE3B13FA1 /* App */,
+				18E4DA77664180B4DD8E726B /* Domain */,
+				027F4AF09A129274C46A2CCF /* Views */,
+				D376EE887096DE334CADB54D /* Resources */,
+				BB796D1DB86CACC0F6324A78 /* Tests */,
+				2548C7E4E8C297495DE77F87 /* UITests */,
+				02976A5418A7447C8300E03A /* Shared */,
+				9197852E9961DBA64E530B4A /* ShareExtension */,
+				891C644CBCE23C7DC1FBF489 /* Sorting */,
+				01B786F6F57DD2AAC43E5210 /* OrganizingWidget */,
+			);
+			sourceTree = "<group>";
+		};
+		8569ECED7551B89E826B2B2C /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				9CD45C8D83D2E268C52D49FE /* iOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		891C644CBCE23C7DC1FBF489 /* Sorting */ = {
+			isa = PBXGroup;
+			children = (
+				EF24E639F51638A06345BE88 /* GuidedCamera.swift */,
+				3697D5809035BA8A19E69D77 /* SortingPlan.swift */,
+				66334F76A450234637769691 /* RoomLens.swift */,
+				A1470C327FCBFD1C402C0784 /* OrganizingIllustrations.swift */,
+				D2DBA6DAECD20687C9200883 /* PhotoGuideViews.swift */,
+				E3632155BC23B4DA6D8002E3 /* PhotoMarkEditor.swift */,
+				43D90869A2B87FFA734F48BD /* PhotoGuideCanvas.swift */,
+				48139D3B258064E1A93D978B /* PhotoGuidance.swift */,
+				E2342C291211727F386B0CD8 /* NestObjects.mlpackage */,
+				48B3F2D1B1D73596A362D900 /* PhotoObjectDetector.swift */,
+				8982577EEC778166CEBD4E64 /* PlacementBoard.swift */,
+				2575F5C4CF0DAE24CE2BC026 /* SortingView.swift */,
+				B72D6A9823F441801E0AC011 /* OrganizingSession.swift */,
+				B72D6A9823F441801E0AC012 /* OrganizingJourneyView.swift */,
+				E1AAFA6AABDB3E7BA108B112 /* FurnitureMatchView.swift */,
+				B72D6A9823F441801E0AC013 /* OrganizingEntryView.swift */,
+				E673471E4A34897896B99BF3 /* PhotoTools.swift */,
+				2D4B81BDB54B1647CC6D16EC /* PublicNote.swift */,
+				8047B556A9FAB870EEF0A8B7 /* GuidedSteps.swift */,
+				96C4DAE080201778648965D0 /* ReferenceChoices.swift */,
+				F7AD98BA8A2B4640025FD243 /* DeskPreferences.swift */,
+				BF26FF558AE5303886C0F39C /* OrganizingRoomScanView.swift */,
+				D6DF0DB1749A9B2493B5B0A7 /* OrganizingCheckpoints.swift */,
+				185E3C6FC5102AB76A2AAFE8 /* DailyReset.swift */,
+			);
+			name = Sorting;
+			path = Sorting;
+			sourceTree = "<group>";
+		};
+		9197852E9961DBA64E530B4A /* ShareExtension */ = {
+			isa = PBXGroup;
+			children = (
+				3A8FCC4E21B69E906348A979 /* ShareViewController.swift */,
+			);
+			name = ShareExtension;
+			path = ShareExtension;
+			sourceTree = "<group>";
+		};
+		9CD45C8D83D2E268C52D49FE /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				E5430310F2C5C635688505F9 /* Foundation.framework */,
+				98BBF74C855061E35A1D225D /* Foundation.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+		AED6C237CD632D4CE3B13FA1 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				5DB166CEB37A04B354AFFFB5 /* NestStyle.swift */,
+				8F580787B049C6EB4E6D1322 /* SmartPawNestApp.swift */,
+				123521B83C68B02C2B3B3C13 /* NestRootView.swift */,
+				69B97B33FBC48EB3B7996505 /* OrganizingLiveActivity.swift */,
+				12001E419616C08B57D72832 /* Info.plist */,
+			);
+			name = App;
+			path = App;
+			sourceTree = "<group>";
+		};
+		BB796D1DB86CACC0F6324A78 /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				8D0971DCC0FA4AE4842DF134 /* HabitatDomainTests.swift */,
+				BE7096F9A75A0CAC9387B497 /* LibraryRecordsTests.swift */,
+				8B454BB8EB0EA13E891B6358 /* FurniturePlacementTests.swift */,
+				BED2A973ABE339C9C85ABEA5 /* CollectionImportTests.swift */,
+				A447847A0E7E31FF425236C4 /* SortingTests.swift */,
+				F2E9A1F1173C3BFE75D48E1E /* PhotoGuideTests.swift */,
+				4E7A1D182364F872E9E9E1DD /* SetupPlanTests.swift */,
+				037360F6AEEC0EB9A18AFB0E /* UnifiedLibraryTests.swift */,
+			);
+			name = Tests;
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		CCE1A257170CD577A1B5C598 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				D99D8A56063896E44FF4FA9D /* SmartPawNest.app */,
+				0EF74D7834E45F3613675D9A /* SmartPawNestTests.xctest */,
+				E29296548D39CF02069ADCB1 /* SmartPawNestUITests.xctest */,
+				8271A04D908D91D75AC3B411 /* CollectionShare.appex */,
+				AD731AAB60E1F2BC4D90EB43 /* OrganizingWidget.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		D376EE887096DE334CADB54D /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				0C6949CCDA647A3BE7C799E2 /* Assets.xcassets */,
+				B72D6A9823F441801E0AC061 /* PrivacyInfo.xcprivacy */,
+				0B460C12209E9040A7CD3BB5 /* YOLOX-NOTICE.txt */,
+				5B1D39CF189921F2E0DBB004 /* RoomPreview */,
+			);
+			name = Resources;
+			path = Resources;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		476C427A4DFF5A13AC114CB4 /* CollectionShare */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = EA71675433431D2C2046AC38 /* Build configuration list for PBXNativeTarget "CollectionShare" */;
+			buildPhases = (
+				C91E258E36AC1ABDBEE12D4B /* Sources */,
+				A76BA8496399D296410884C8 /* Frameworks */,
+				5E430735D1D32406B7AF6AAD /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = CollectionShare;
+			productName = CollectionShare;
+			productReference = 8271A04D908D91D75AC3B411 /* CollectionShare.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		6B6C12378F069373A6B907C9 /* SmartPawNestTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 43D074D07A498E787BB8A0B3 /* Build configuration list for PBXNativeTarget "SmartPawNestTests" */;
+			buildPhases = (
+				4CAB2135A549844A198303E8 /* Sources */,
+				D70F57EE02AACCC382B15D19 /* Frameworks */,
+				36F957E2A8F9861D88832B55 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D2E9AFE176C8EC4A3E5F46A4 /* PBXTargetDependency */,
+			);
+			name = SmartPawNestTests;
+			productName = SmartPawNestTests;
+			productReference = 0EF74D7834E45F3613675D9A /* SmartPawNestTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		885C0E05BD091A15F02DB7AC /* OrganizingWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 54052A75067499BF7EADD198 /* Build configuration list for PBXNativeTarget "OrganizingWidget" */;
+			buildPhases = (
+				923CE3A34E9204D16C219B44 /* Sources */,
+				AB5765618B7FE2FE878D9700 /* Frameworks */,
+				925593DBE84CD60356336D2D /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = OrganizingWidget;
+			productName = OrganizingWidget;
+			productReference = AD731AAB60E1F2BC4D90EB43 /* OrganizingWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		99EFF110E95C8B0909F28205 /* SmartPawNest */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6BC913CBC724DC85ACA0CDBF /* Build configuration list for PBXNativeTarget "SmartPawNest" */;
+			buildPhases = (
+				870EBD0BA73C921B44F97BD4 /* Sources */,
+				D892DA4AA103B043B4D391FA /* Frameworks */,
+				D9203D4B5C2558D5875426E3 /* Resources */,
+				53E3717138BAA0FA77509628 /* Embed App Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				FF4B507850AAD6F6A6A90878 /* PBXTargetDependency */,
+				CFD7C62C2C9A0B5B76AE19FD /* PBXTargetDependency */,
+			);
+			name = SmartPawNest;
+			productName = SmartPawNest;
+			productReference = D99D8A56063896E44FF4FA9D /* SmartPawNest.app */;
+			productType = "com.apple.product-type.application";
+		};
+		F71C130438ADDEEAD0908558 /* SmartPawNestUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9FA97209AE2CCDB6BC95E06D /* Build configuration list for PBXNativeTarget "SmartPawNestUITests" */;
+			buildPhases = (
+				5FF3399FA6548D8CD6C427CC /* Sources */,
+				58763451591DA5228AF9B255 /* Frameworks */,
+				32E9F5B8C551FC5B994F992A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				3FFC5B24D9D14B1D5CB5887D /* PBXTargetDependency */,
+			);
+			name = SmartPawNestUITests;
+			productName = SmartPawNestUITests;
+			productReference = E29296548D39CF02069ADCB1 /* SmartPawNestUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		C8C5D328B38D0235063025BA /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1640;
+			};
+			buildConfigurationList = EC4B1EEB31B62FDF3BF70020 /* Build configuration list for PBXProject "SmartPawNest" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = "zh-Hans";
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				"zh-Hans",
+				en,
+				Base,
+			);
+			mainGroup = 42548C72726CF10106EEB6DF;
+			minimizedProjectReferenceProxies = 0;
+			preferredProjectObjectVersion = 100;
+			productRefGroup = CCE1A257170CD577A1B5C598 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				99EFF110E95C8B0909F28205 /* SmartPawNest */,
+				6B6C12378F069373A6B907C9 /* SmartPawNestTests */,
+				F71C130438ADDEEAD0908558 /* SmartPawNestUITests */,
+				476C427A4DFF5A13AC114CB4 /* CollectionShare */,
+				885C0E05BD091A15F02DB7AC /* OrganizingWidget */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		32E9F5B8C551FC5B994F992A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				85005218FC44DF38B6D39DEC /* SortingFixture.jpg in Resources */,
+				B72D6A9823F441801E0AC020 /* OrganizingDeskFixture.jpg in Resources */,
+				B72D6A9823F441801E0AC021 /* OrganizingShelfFixture.jpg in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		36F957E2A8F9861D88832B55 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8F8BD423D8CB4B6091877231 /* OrganizingDeskFixture.jpg in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5E430735D1D32406B7AF6AAD /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		925593DBE84CD60356336D2D /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D9203D4B5C2558D5875426E3 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				961DE01FD553447A9BF434BB /* Assets.xcassets in Resources */,
+				B72D6A9823F441801E0AC060 /* PrivacyInfo.xcprivacy in Resources */,
+				5DE138BBFE49EAD3E398272E /* YOLOX-NOTICE.txt in Resources */,
+				5B1D39CF189921F2E0DBB003 /* RoomPreview in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		4CAB2135A549844A198303E8 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BD6680AAD899151090DA3E1B /* HabitatDomainTests.swift in Sources */,
+				F4E9B86CDCAC861B867EA0FF /* LibraryRecordsTests.swift in Sources */,
+				AA732CAF3E5DEFCB659C3A44 /* FurniturePlacementTests.swift in Sources */,
+				7E72F12F72007D0C302CDC0E /* CollectionImportTests.swift in Sources */,
+				AC6329C32FD66F08804F6E3A /* SortingTests.swift in Sources */,
+				1D726765529D4997D67A7DFE /* PhotoGuideTests.swift in Sources */,
+				37E07A3974F9F67FCC667B6A /* SetupPlanTests.swift in Sources */,
+				61556BCD93BFE9E5FD9B76FE /* UnifiedLibraryTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5FF3399FA6548D8CD6C427CC /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D753ADD255B3E6E84C3A866D /* SmartPawNestUITests.swift in Sources */,
+				8CC0FD68DDD5D565E1A65307 /* ProductStructureUITests.swift in Sources */,
+				DEC551A0C9726C6A2636B388 /* SceneSelectionUITests.swift in Sources */,
+				DB8D5AA766B5EA6C48C4AE03 /* NativeRoomFlowUITests.swift in Sources */,
+				5B1D39CF189921F2E0DBA090 /* RoomPreviewUITests.swift in Sources */,
+				87A2584172425F6648BDA997 /* CollectionFlowUITests.swift in Sources */,
+				409DB8A15736BFEE1D62F2CB /* SortingUITests.swift in Sources */,
+				710EAAAEC6BFF4BB2D8E40B1 /* PhotoGuideUITests.swift in Sources */,
+				8A64FD872AC6E345838B1979 /* UnifiedFrontendUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		870EBD0BA73C921B44F97BD4 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7A2A2C1C7B14C47DB0D677F4 /* NestStyle.swift in Sources */,
+				9964815FA8F97855A35D9AEA /* SmartPawNestApp.swift in Sources */,
+				E633B4B53221EB9318913349 /* HabitatLayout.swift in Sources */,
+				0290DB9E2915B6B3CE68C220 /* HabitatRecord.swift in Sources */,
+				455B07064657C66E64E8D499 /* SpaceTemplate.swift in Sources */,
+				0EB8D6788BF47874283193C5 /* EnvironmentSetupView.swift in Sources */,
+				4C2A58BBD94C574BA0D66906 /* IsometricCanvas.swift in Sources */,
+				E367751BB8A207BA69381B27 /* SpaceEditorView.swift in Sources */,
+				2FC3DC6D32BE02258311A16B /* SpacesHomeView.swift in Sources */,
+				5B1D39CF189921F2E0DBB001 /* RoomPreviewView.swift in Sources */,
+				7CD45D512108BB46A7ED3C62 /* QuickHomeRecipe.swift in Sources */,
+				0C063A7713FB54B3D0D8479C /* NestRootView.swift in Sources */,
+				BA7B8A9DEEE8E2BA7CE29E08 /* CaptureRecord.swift in Sources */,
+				44A03C94BDA2E94BC62B8A61 /* LibraryRecords.swift in Sources */,
+				7E40DB2F6C97184D2D5D52FF /* SceneConfiguration.swift in Sources */,
+				2E61B25556BBEE61C1CEE1E4 /* CaptureLibraryView.swift in Sources */,
+				4EC6F87B4E99B09C51F14C15 /* CollectionsView.swift in Sources */,
+				9BB885AD19A623E230E86969 /* ItemsView.swift in Sources */,
+				D655227EA5C7A6EA3CEC475D /* SceneMapView.swift in Sources */,
+				C85AFB0BCDE6CF968B833775 /* FurniturePlacement.swift in Sources */,
+				E58CECF648FC1837D9C5A419 /* MiniatureRoomView.swift in Sources */,
+				5B1D39CF189921F2E0DBA001 /* WardrobeFrontView.swift in Sources */,
+				5B1D39CF189921F2E0DBA003 /* BedroomWardrobeModel.swift in Sources */,
+				5B1D39CF189921F2E0DBA005 /* InteractiveDeskModel.swift in Sources */,
+				2592248B703F4E0D2098523B /* HabitatHouseView.swift in Sources */,
+				B15B578BD9714D8CD6E35B6D /* CollectionsFeature.swift in Sources */,
+				32C17C4AD3BD9ADA07EA7252 /* InspirationPreview.swift in Sources */,
+				A93A605FD067558734FF462A /* CollectionInbox.swift in Sources */,
+				45822CB52AE51650EB591165 /* GuidedCamera.swift in Sources */,
+				3CD243A511C65E6206FB11CF /* SortingPlan.swift in Sources */,
+				85E422D30677A32AF4B93725 /* RoomLens.swift in Sources */,
+				A1470C327FCBFD1C402C0785 /* OrganizingIllustrations.swift in Sources */,
+				6B0873D1F0D7E9FBF0C7554E /* PhotoGuideViews.swift in Sources */,
+				1A3F252BE3072E6B897CE7F9 /* PhotoMarkEditor.swift in Sources */,
+				B248F30BA7C3F180D3F02A82 /* PhotoGuideCanvas.swift in Sources */,
+				BB2177896A788FFD117B839B /* PhotoGuidance.swift in Sources */,
+				E1CE1A3DB56DBD96C20407D1 /* NestObjects.mlpackage in Sources */,
+				3862841E3FE3FCAE82EF231D /* PhotoObjectDetector.swift in Sources */,
+				95AA8960117B2FD07F7F6DC3 /* PlacementBoard.swift in Sources */,
+				C4587D943DC392AA0A88FEEA /* SortingView.swift in Sources */,
+				B72D6A9823F441801E0AC001 /* OrganizingSession.swift in Sources */,
+				B72D6A9823F441801E0AC002 /* OrganizingJourneyView.swift in Sources */,
+				E1AAFA6AABDB3E7BA108B102 /* FurnitureMatchView.swift in Sources */,
+				B72D6A9823F441801E0AC003 /* OrganizingEntryView.swift in Sources */,
+				2D85E58CCB69CD283DB912AE /* PhotoTools.swift in Sources */,
+				943178B0EBA4031C668AED83 /* PublicNote.swift in Sources */,
+				F34E0650A775DFC7DC37CC8D /* GuidedSteps.swift in Sources */,
+				27269115BD563C14605A7249 /* ReferenceChoices.swift in Sources */,
+				8B1F4AD01BF697CF105EBD98 /* DeskPreferences.swift in Sources */,
+				35167E27DA41178DACB912CE /* OrganizingActivityAttributes.swift in Sources */,
+				CE011154BC5DA074AA912A08 /* OrganizingLiveActivity.swift in Sources */,
+				87E4819D45649DADA7CA9640 /* OrganizingRoomScanView.swift in Sources */,
+				2E6FB48DD54EB8F97AA28137 /* SetupPlan.swift in Sources */,
+				15C8188767197A634DAAFFA6 /* SpaceModels.swift in Sources */,
+				A5DF73064C16DD930829D76D /* SpaceDirectory.swift in Sources */,
+				66E8C28B6F5472D63594247A /* InventoryPlacement.swift in Sources */,
+				EC9A97DEF153343C2CD099C9 /* InventoryTools.swift in Sources */,
+				DA1EA39920741E3F01677CDD /* GrowthCenter.swift in Sources */,
+				80B4CE82A9DF40DC546CF726 /* ProfileCenter.swift in Sources */,
+				8EAAE02DDBBCDB3DBB8AFF7B /* AccountExperience.swift in Sources */,
+				9E66DAACDE907B4098B4B52A /* LocationChanges.swift in Sources */,
+				A0549F3DBE9DC9B010CBF265 /* FurnitureTools.swift in Sources */,
+				922411369CBC4D75DC65D877 /* LocationRemoval.swift in Sources */,
+				4AFB21B0192BE276EE928A94 /* OrganizingCheckpoints.swift in Sources */,
+				61C7FF46C439248F4556507A /* DailyReset.swift in Sources */,
+				3E3CAD020E533899A7001C6A /* StorageRecovery.swift in Sources */,
+				0AFB5C26F71DB6218C0848FF /* SharedInspiration.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		923CE3A34E9204D16C219B44 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				74B6091065350BAF9B44DFD0 /* OrganizingActivityWidget.swift in Sources */,
+				CE3553B1C7E8B7D8F8A80A5E /* OrganizingActivityAttributes.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C91E258E36AC1ABDBEE12D4B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0D3BF267D347323871C0B62C /* ShareViewController.swift in Sources */,
+				0A92C13F1ACDDF93211C5EFA /* CollectionInbox.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		3FFC5B24D9D14B1D5CB5887D /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = SmartPawNest;
+			target = 99EFF110E95C8B0909F28205 /* SmartPawNest */;
+			targetProxy = 136AE64CCA14A44B182AD0EA /* PBXContainerItemProxy */;
+		};
+		CFD7C62C2C9A0B5B76AE19FD /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = OrganizingWidget;
+			target = 885C0E05BD091A15F02DB7AC /* OrganizingWidget */;
+			targetProxy = EA34C4B2564FFD1BBB913F3F /* PBXContainerItemProxy */;
+		};
+		D2E9AFE176C8EC4A3E5F46A4 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = SmartPawNest;
+			target = 99EFF110E95C8B0909F28205 /* SmartPawNest */;
+			targetProxy = F6C9F6EEAAA0DA3259128A30 /* PBXContainerItemProxy */;
+		};
+		FF4B507850AAD6F6A6A90878 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = CollectionShare;
+			target = 476C427A4DFF5A13AC114CB4 /* CollectionShare */;
+			targetProxy = 9B149ACA2B72EE0A1595A033 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		09D208AB42CABB49E7BB7C5D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = OrganizingWidget/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.qszjlzz.smartpaw.nest.organizing-widget";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		1E4AC704557986871563804B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_ENTITLEMENTS = App/SmartPawNest.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = App/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "灵爪收纳";
+				INFOPLIST_KEY_NSCameraUsageDescription = "拍下想整理的空间和物品，方便稍后查看与整理。";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = NO;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.qszjlzz.smartpaw.nest;
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		28E60496F670F6FC84936A94 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_ENTITLEMENTS = ShareExtension/CollectionShare.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = ShareExtension/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.qszjlzz.smartpaw.nest.collections-share";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		31AB98302A7C453E8265CC15 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.qszjlzz.smartpaw.nest.SmartPawNestUITests;
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = SmartPawNest;
+			};
+			name = Debug;
+		};
+		5F96BA8E3F3C6F6D61920389 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		661B2E5569B4EEB8EFC50D0F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.qszjlzz.smartpaw.nest.SmartPawNestTests;
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/SmartPawNest.app/SmartPawNest";
+			};
+			name = Debug;
+		};
+		8D8EBF989172CE566AED0EAF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.qszjlzz.smartpaw.nest.SmartPawNestTests;
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/SmartPawNest.app/SmartPawNest";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		A589731E72AF9B1061D5CBCC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = OrganizingWidget/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.qszjlzz.smartpaw.nest.organizing-widget";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		ABDB44A10D1D7D5E79E811F7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_ENTITLEMENTS = App/SmartPawNest.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = App/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "灵爪收纳";
+				INFOPLIST_KEY_NSCameraUsageDescription = "拍下想整理的空间和物品，方便稍后查看与整理。";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = NO;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.qszjlzz.smartpaw.nest;
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		D3863E08A4D094A6E1C879F6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.qszjlzz.smartpaw.nest.SmartPawNestUITests;
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = SmartPawNest;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		E936E1B2E8E49E1288AD5CA6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_ENTITLEMENTS = ShareExtension/CollectionShare.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = ShareExtension/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.qszjlzz.smartpaw.nest.collections-share";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		F6174294D9DC37ED8B87147E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		43D074D07A498E787BB8A0B3 /* Build configuration list for PBXNativeTarget "SmartPawNestTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8D8EBF989172CE566AED0EAF /* Release */,
+				661B2E5569B4EEB8EFC50D0F /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		54052A75067499BF7EADD198 /* Build configuration list for PBXNativeTarget "OrganizingWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A589731E72AF9B1061D5CBCC /* Release */,
+				09D208AB42CABB49E7BB7C5D /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		6BC913CBC724DC85ACA0CDBF /* Build configuration list for PBXNativeTarget "SmartPawNest" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				ABDB44A10D1D7D5E79E811F7 /* Release */,
+				1E4AC704557986871563804B /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		9FA97209AE2CCDB6BC95E06D /* Build configuration list for PBXNativeTarget "SmartPawNestUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D3863E08A4D094A6E1C879F6 /* Release */,
+				31AB98302A7C453E8265CC15 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		EA71675433431D2C2046AC38 /* Build configuration list for PBXNativeTarget "CollectionShare" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E936E1B2E8E49E1288AD5CA6 /* Release */,
+				28E60496F670F6FC84936A94 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		EC4B1EEB31B62FDF3BF70020 /* Build configuration list for PBXProject "SmartPawNest" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5F96BA8E3F3C6F6D61920389 /* Debug */,
+				F6174294D9DC37ED8B87147E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = C8C5D328B38D0235063025BA /* Project object */;
+}

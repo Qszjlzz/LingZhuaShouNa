@@ -1,0 +1,22 @@
+{
+  "scene": "atelier",
+  "esbuild": "0.28.2",
+  "format": "iife",
+  "target": "safari18",
+  "sources": {
+    "WebPreview/atelier/index.html": "f2f988117aa7a70c32067d834d27957c519f7d9cf53b355ed7fb284ad54223a5",
+    "WebPreview/atelier/main.js": "ffbefe94b8df9b1f763394ab9205f6068f3f2afb9e76889e003260ff6a33ee33",
+    "WebPreview/atelier/primitives.js": "2fd3159916f35df90add9bd7d0b2ee584e9793ef26bb4a84dd32cfadbddc80ac",
+    "WebPreview/atelier/props.js": "15a8bda1a2145258f1c7ff62094fa4884c8b437c4f0e2928b3bb29213fa5f2d8",
+    "WebPreview/atelier/style.css": "626bdab557ca3e9d7c796b83f9a29a892b3aede5bbec365e6209ea6a67881246",
+    "WebPreview/roomFrames.js": "4fe9f308d4fa517d5c38f92a882a89d0e070770a9bd420a523fb3d37996196ba",
+    "WebPreview/vendor/THREE-LICENSE.txt": "b7177386993451af97c46525ceac74d714c9a50ba6a2944d2cc28fd93e397007",
+    "WebPreview/vendor/three.module.js": "ce1fa418de16a19495a9f72495580e3015d7745c296d3ce0485897f902ddedfb"
+  },
+  "files": {
+    "index.html": "edbd2fc838d6cf61a5c80fdc395e9211e0d21759232ccf47f7e03766a291dfb4",
+    "style.css": "626bdab557ca3e9d7c796b83f9a29a892b3aede5bbec365e6209ea6a67881246",
+    "main.bundle.js.LEGAL.txt": "cd43b8cb3360818a1ede143c0905ed678e9fe989253cabe6c7e2a63d4a7e9673",
+    "main.bundle.js": "43fcc1b4a350ce770615d68bf8bd178d09c2ffe069de3aea641d72edd83ebfb7"
+  }
+}

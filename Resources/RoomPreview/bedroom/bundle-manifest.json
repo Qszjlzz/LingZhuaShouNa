@@ -1,0 +1,22 @@
+{
+  "scene": "bedroom",
+  "esbuild": "0.28.2",
+  "format": "iife",
+  "target": "safari18",
+  "sources": {
+    "WebPreview/atelier/primitives.js": "2fd3159916f35df90add9bd7d0b2ee584e9793ef26bb4a84dd32cfadbddc80ac",
+    "WebPreview/bedroom/index.html": "55db5c1b7c100a7fdc39ed9d36437b9320197fbd7239ad2c34a904491dbb0920",
+    "WebPreview/bedroom/main.js": "df07c1caf8ede65c5125d3054d5b8b00c06177000a73f75bd78b85b8469c34a9",
+    "WebPreview/bedroom/models.js": "a5380e80577d20dfb9a81eb8e8d1d92a73989f28f902eb9828a84525745cfe2c",
+    "WebPreview/bedroom/style.css": "0963a22e02f717a51f0cbc079bb1a3b68743d42dc1f4948e35c4c37468adc93f",
+    "WebPreview/roomFrames.js": "4fe9f308d4fa517d5c38f92a882a89d0e070770a9bd420a523fb3d37996196ba",
+    "WebPreview/vendor/THREE-LICENSE.txt": "b7177386993451af97c46525ceac74d714c9a50ba6a2944d2cc28fd93e397007",
+    "WebPreview/vendor/three.module.js": "ce1fa418de16a19495a9f72495580e3015d7745c296d3ce0485897f902ddedfb"
+  },
+  "files": {
+    "index.html": "d4bec0a9f15f733f17206059cd96a056331701fbcadf8fac6fcb0f4a40de68aa",
+    "style.css": "0963a22e02f717a51f0cbc079bb1a3b68743d42dc1f4948e35c4c37468adc93f",
+    "main.bundle.js.LEGAL.txt": "cd43b8cb3360818a1ede143c0905ed678e9fe989253cabe6c7e2a63d4a7e9673",
+    "main.bundle.js": "c71e311b871f7e00a588597178bb6c1fba649adbda48eb4b90ff720342ff3da2"
+  }
+}

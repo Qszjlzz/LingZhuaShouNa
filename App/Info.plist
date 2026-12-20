@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleLocalizations</key>
+    <array>
+        <string>zh-Hans</string>
+    </array>
+    <key>CFBundleURLTypes</key>
+    <array>
+        <dict>
+            <key>CFBundleURLName</key>
+            <string>com.qszjlzz.smartpaw.nest.organizing</string>
+            <key>CFBundleURLSchemes</key>
+            <array><string>smartpawnest</string></array>
+        </dict>
+    </array>
+    <key>UILaunchScreen</key>
+    <dict>
+        <key>UIColorName</key>
+        <string>NestLaunchCanvas</string>
+    </dict>
+    <key>NSSupportsLiveActivities</key>
+    <true/>
+    <key>OrganizingPlanURL</key>
+    <string>$(ORGANIZING_PLAN_URL)</string>
+</dict>
+</plist>

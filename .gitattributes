@@ -1,0 +1,4 @@
+# These generated JS bundles are checked against SHA-256 manifests at runtime.
+Resources/RoomPreview/*/main.bundle.js binary linguist-generated=true
+*.mlmodel binary
+*.bin binary
